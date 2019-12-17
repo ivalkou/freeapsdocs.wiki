@@ -2,8 +2,7 @@
 Процедура сборки не должна отличаться от [Loop Workspaces](https://loopkit.github.io/loopdocs/build/loopworkspace/)
 
 Также можете присоединиться к нашей группе в Telegram: [Loop/FreeAPS. Помощь и обсуждение](https://t.me/LoopAPS)
-
-И подписаться на наш канал в Telegram (двуязычный): [FreeAPS News](https://t.me/FreeAPSNews)
+и подписаться на наш канал в Telegram (двуязычный): [FreeAPS News](https://t.me/FreeAPSNews)
 
 Обязательно прочтите документацию: [Loop Docs](https://loopkit.github.io/loopdocs)
 Также прочтите Looptips, хотя некоторые из советов для микроболюсов отличаются: [Loop tips](https://kdisimone.github.io/looptips/)
