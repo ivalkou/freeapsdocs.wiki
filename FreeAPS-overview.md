@@ -1,8 +1,8 @@
 You can find [Ivalkou](https://t.me/Ivalkou)'s branch here: [https://github.com/ivalkou/LoopWorkspace/](https://github.com/ivalkou/LoopWorkspace/)
 The build procedure shouldn't differ from [Loop Workspaces](https://loopkit.github.io/loopdocs/build/loopworkspace/)' one
 
-Also consider joining our Telegram group: [Loop/FreeAPS. Help and discussion](https://t.me/LoopAPSEng)
-And sign up for our Telegram channel (bilingual): [FreeAPS News](https://t.me/FreeAPSNews)
+Also consider joining our Telegram group: [Loop/FreeAPS. Help and discussion](https://t.me/LoopAPSEng) 
+and sign up for our Telegram channel (bilingual): [FreeAPS News](https://t.me/FreeAPSNews)
 
 Definitely read the docs: [Loop docs](https://loopkit.github.io/loopdocs)
 Also be sure to check Looptips, though some of them are different for Microbolusing: [Loop tips](https://kdisimone.github.io/looptips/)
